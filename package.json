@@ -1,0 +1,16 @@
+{
+  "name": "vxapps-backend",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Backend cloud functions for the WeChat gaming squad mini-program.",
+  "scripts": {
+    "test": "node --test",
+    "check": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "wx-server-sdk": "^3.0.1"
+  }
+}
